@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1722 2348"
+ width="1722" height="2348"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1722" height="2348" preserveAspectRatio="none" xlink:href="images/268.avif"/>
+<text x="264.0" y="256.5" xml:space="preserve"> </text>
+<text x="264.0" y="257.5">
+  <tspan x="264.0" y="290.75" font-size="66.5px" textLength="262.5" lengthAdjust="spacingAndGlyphs">Bleibe</tspan>
+  <tspan x="558.5" y="290.5" font-size="66.0px" textLength="139.0" lengthAdjust="spacingAndGlyphs">mit</tspan>
+  <tspan x="728.0" y="290.25" font-size="65.5px" textLength="149.5" lengthAdjust="spacingAndGlyphs">mir</tspan>
+  <tspan x="905.0" y="290.25" font-size="65.5px" textLength="77.5" lengthAdjust="spacingAndGlyphs">in</tspan>
+  <tspan x="1010.5" y="300.25" font-size="85.5px" textLength="505.5" lengthAdjust="spacingAndGlyphs">Verbindung</tspan>
+  <tspan x="226.5" y="401.0" font-size="65.0px" textLength="161.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="417.5" y="400.25" font-size="66.5px" textLength="279.5" lengthAdjust="spacingAndGlyphs">immer</tspan>
+  <tspan x="726.5" y="400.0" font-size="67.0px" textLength="141.5" lengthAdjust="spacingAndGlyphs">auf</tspan>
+  <tspan x="889.0" y="400.5" font-size="65.0px" textLength="177.5" lengthAdjust="spacingAndGlyphs">dem</tspan>
+  <tspan x="1096.5" y="400.0" font-size="67.0px" textLength="456.5" lengthAdjust="spacingAndGlyphs">Laufenden</tspan>
+  <tspan x="788.0" y="652.75" font-size="33.5px" textLength="203.0" lengthAdjust="spacingAndGlyphs">Webseite:</tspan>
+  <tspan x="768.0" y="729.5" font-size="44.0px" textLength="247.0" lengthAdjust="spacingAndGlyphs">raikgarve.de</tspan>
+  <tspan x="681.0" y="802.75" font-size="42.5px" textLength="406.5" lengthAdjust="spacingAndGlyphs">Bildungsakademie:</tspan>
+  <tspan x="749.0" y="875.0" font-size="44.0px" textLength="287.0" lengthAdjust="spacingAndGlyphs">raikgarve.com</tspan>
+  <tspan x="711.0" y="948.5" font-size="43.0px" textLength="360.0" lengthAdjust="spacingAndGlyphs">Telegram-Kanal:</tspan>
+  <tspan x="659.5" y="1016.5" font-size="35.0px" textLength="466.0" lengthAdjust="spacingAndGlyphs">t.me/Gesundheitslehrer</tspan>
+  <tspan x="716.5" y="1089.5" font-size="33.0px" textLength="350.0" lengthAdjust="spacingAndGlyphs">YouTube-Kanal:</tspan>
+  <tspan x="393.0" y="1167.5" font-size="45.0px" textLength="1000.0" lengthAdjust="spacingAndGlyphs">youtube.com/(@RaikGarveDeinGesundheitslehrer</tspan>
+  <tspan x="861.0" y="2140.75" font-size="33.5px" textLength="71.5" lengthAdjust="spacingAndGlyphs">268</tspan>
+</text>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1722 2368"
+ width="1722" height="2368"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1722" height="2368" preserveAspectRatio="none" xlink:href="images/071.avif"/>
+<text x="157.5" y="210.0" xml:space="preserve"> </text>
+<text x="157.5" y="211.0">
+  <tspan x="157.5" y="228.75" font-size="35.5px" textLength="109.0" lengthAdjust="spacingAndGlyphs">allem</tspan>
+  <tspan x="289.0" y="229.0" font-size="35.0px" textLength="68.0" lengthAdjust="spacingAndGlyphs">auf</tspan>
+  <tspan x="374.0" y="229.0" font-size="35.0px" textLength="74.5" lengthAdjust="spacingAndGlyphs">drei</tspan>
+  <tspan x="471.5" y="229.0" font-size="35.0px" textLength="148.5" lengthAdjust="spacingAndGlyphs">Ebenen</tspan>
+  <tspan x="642.0" y="236.25" font-size="39.5px" textLength="214.5" lengthAdjust="spacingAndGlyphs">ausgesetzt:</tspan>
+  <tspan x="881.5" y="229.0" font-size="35.0px" textLength="71.0" lengthAdjust="spacingAndGlyphs">den</tspan>
+  <tspan x="973.5" y="229.0" font-size="35.0px" textLength="148.0" lengthAdjust="spacingAndGlyphs">Ebenen</tspan>
+  <tspan x="1144.0" y="229.0" font-size="35.0px" textLength="63.5" lengthAdjust="spacingAndGlyphs">des</tspan>
+  <tspan x="1230.5" y="232.75" font-size="40.5px" textLength="183.5" lengthAdjust="spacingAndGlyphs">Denkens,</tspan>
+  <tspan x="1437.5" y="229.75" font-size="34.5px" textLength="64.0" lengthAdjust="spacingAndGlyphs">des</tspan>
+  <tspan x="157.0" y="303.25" font-size="34.5px" textLength="157.0" lengthAdjust="spacingAndGlyphs">Fühlens</tspan>
+  <tspan x="329.0" y="303.25" font-size="34.5px" textLength="74.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="417.5" y="303.25" font-size="34.5px" textLength="64.0" lengthAdjust="spacingAndGlyphs">des</tspan>
+  <tspan x="496.0" y="303.0" font-size="35.0px" textLength="197.5" lengthAdjust="spacingAndGlyphs">Handelns.</tspan>
+  <tspan x="815.5" y="2158.0" font-size="33.0px" textLength="41.0" lengthAdjust="spacingAndGlyphs">71</tspan>
+</text>
+</svg>

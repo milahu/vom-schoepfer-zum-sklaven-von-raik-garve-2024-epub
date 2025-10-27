@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1718 2350"
+ width="1718" height="2350"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1718" height="2350" preserveAspectRatio="none" xlink:href="images/238.avif"/>
+<text x="225.5" y="198.5" xml:space="preserve"> </text>
+<text x="225.5" y="199.5">
+  <tspan x="225.5" y="220.5" font-size="41.0px" textLength="139.0" lengthAdjust="spacingAndGlyphs">ziehen,</tspan>
+  <tspan x="392.5" y="220.25" font-size="29.5px" textLength="128.5" lengthAdjust="spacingAndGlyphs">anstatt</tspan>
+  <tspan x="547.0" y="222.0" font-size="44.0px" textLength="237.5" lengthAdjust="spacingAndGlyphs">irgendetwas</tspan>
+  <tspan x="810.5" y="216.75" font-size="34.5px" textLength="124.0" lengthAdjust="spacingAndGlyphs">hinein</tspan>
+  <tspan x="960.5" y="222.75" font-size="22.5px" textLength="46.0" lengthAdjust="spacingAndGlyphs">zu</tspan>
+  <tspan x="1033.0" y="221.75" font-size="44.5px" textLength="144.5" lengthAdjust="spacingAndGlyphs">stopfen</tspan>
+  <tspan x="1202.5" y="216.75" font-size="34.5px" textLength="74.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="1302.0" y="216.75" font-size="34.5px" textLength="60.5" lengthAdjust="spacingAndGlyphs">ein</tspan>
+  <tspan x="1388.5" y="227.25" font-size="32.5px" textLength="92.0" lengthAdjust="spacingAndGlyphs">ganz</tspan>
+  <tspan x="1506.5" y="216.75" font-size="34.5px" textLength="64.0" lengthAdjust="spacingAndGlyphs">be-</tspan>
+</text>
+<text x="226.5" y="272.5" xml:space="preserve"> </text>
+<text x="226.5" y="273.5">
+  <tspan x="226.5" y="291.25" font-size="34.5px" textLength="176.5" lengthAdjust="spacingAndGlyphs">stimmtes</tspan>
+  <tspan x="424.5" y="291.25" font-size="34.5px" textLength="162.0" lengthAdjust="spacingAndGlyphs">Resultat</tspan>
+  <tspan x="608.0" y="296.75" font-size="22.5px" textLength="45.5" lengthAdjust="spacingAndGlyphs">zu</tspan>
+  <tspan x="675.0" y="293.5" font-size="29.0px" textLength="181.5" lengthAdjust="spacingAndGlyphs">erwarten.</tspan>
+  <tspan x="882.0" y="290.75" font-size="34.5px" textLength="98.5" lengthAdjust="spacingAndGlyphs">Oder</tspan>
+  <tspan x="1002.0" y="290.75" font-size="34.5px" textLength="209.0" lengthAdjust="spacingAndGlyphs">schlimmer</tspan>
+  <tspan x="1231.5" y="294.0" font-size="41.0px" textLength="106.5" lengthAdjust="spacingAndGlyphs">noch,</tspan>
+  <tspan x="1361.5" y="296.5" font-size="23.0px" textLength="46.0" lengthAdjust="spacingAndGlyphs">zu</tspan>
+  <tspan x="1427.5" y="290.75" font-size="34.5px" textLength="142.5" lengthAdjust="spacingAndGlyphs">verlan-</tspan>
+</text>
+<text x="226.0" y="345.5" xml:space="preserve"> </text>
+<text x="226.0" y="346.5">
+  <tspan x="226.0" y="374.25" font-size="32.5px" textLength="80.5" lengthAdjust="spacingAndGlyphs">gen,</tspan>
+  <tspan x="322.5" y="363.75" font-size="34.5px" textLength="83.5" lengthAdjust="spacingAndGlyphs">dass</tspan>
+  <tspan x="421.0" y="369.5" font-size="23.0px" textLength="39.0" lengthAdjust="spacingAndGlyphs">es</tspan>
+  <tspan x="473.5" y="368.5" font-size="44.0px" textLength="276.5" lengthAdjust="spacingAndGlyphs">Vorgegebenes</tspan>
+  <tspan x="765.0" y="363.75" font-size="34.5px" textLength="145.0" lengthAdjust="spacingAndGlyphs">einfach</tspan>
+  <tspan x="923.0" y="369.25" font-size="23.5px" textLength="66.5" lengthAdjust="spacingAndGlyphs">nur</tspan>
+  <tspan x="1003.0" y="363.75" font-size="34.5px" textLength="246.0" lengthAdjust="spacingAndGlyphs">unreflektiert</tspan>
+  <tspan x="1263.5" y="368.5" font-size="44.0px" textLength="222.0" lengthAdjust="spacingAndGlyphs">wiedergibt.</tspan>
+  <tspan x="861.5" y="2142.75" font-size="33.5px" textLength="71.0" lengthAdjust="spacingAndGlyphs">238</tspan>
+</text>
+</svg>

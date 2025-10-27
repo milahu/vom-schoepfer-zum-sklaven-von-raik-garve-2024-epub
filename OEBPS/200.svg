@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1719 2347"
+ width="1719" height="2347"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1719" height="2347" preserveAspectRatio="none" xlink:href="images/200.avif"/>
+<text x="214.5" y="202.0" xml:space="preserve"> </text>
+<text x="214.5" y="203.0">
+  <tspan x="214.5" y="220.75" font-size="34.5px" textLength="93.0" lengthAdjust="spacingAndGlyphs">auch</tspan>
+  <tspan x="324.5" y="220.75" font-size="34.5px" textLength="67.5" lengthAdjust="spacingAndGlyphs">auf</tspan>
+  <tspan x="403.0" y="226.25" font-size="23.5px" textLength="128.0" lengthAdjust="spacingAndGlyphs">unsere</tspan>
+  <tspan x="549.0" y="220.25" font-size="34.5px" textLength="138.0" lengthAdjust="spacingAndGlyphs">Kinder</tspan>
+  <tspan x="702.5" y="226.0" font-size="23.0px" textLength="74.5" lengthAdjust="spacingAndGlyphs">von</tspan>
+  <tspan x="793.5" y="220.75" font-size="34.5px" textLength="137.5" lengthAdjust="spacingAndGlyphs">Geburt</tspan>
+  <tspan x="947.5" y="226.5" font-size="23.0px" textLength="46.0" lengthAdjust="spacingAndGlyphs">an</tspan>
+  <tspan x="1010.0" y="224.0" font-size="41.0px" textLength="173.5" lengthAdjust="spacingAndGlyphs">ausüben,</tspan>
+  <tspan x="1202.5" y="220.75" font-size="34.5px" textLength="53.5" lengthAdjust="spacingAndGlyphs">als</tspan>
+  <tspan x="1272.5" y="221.0" font-size="34.0px" textLength="140.5" lengthAdjust="spacingAndGlyphs">normal</tspan>
+  <tspan x="1430.5" y="225.75" font-size="43.5px" textLength="133.0" lengthAdjust="spacingAndGlyphs">akzep-</tspan>
+  <tspan x="213.5" y="293.5" font-size="34.0px" textLength="89.5" lengthAdjust="spacingAndGlyphs">tiert.</tspan>
+  <tspan x="327.5" y="293.75" font-size="34.5px" textLength="85.0" lengthAdjust="spacingAndGlyphs">Und</tspan>
+  <tspan x="433.5" y="293.5" font-size="34.0px" textLength="58.0" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="514.0" y="298.0" font-size="44.0px" textLength="387.5" lengthAdjust="spacingAndGlyphs">Trauma-Einschläge</tspan>
+  <tspan x="923.5" y="293.25" font-size="34.5px" textLength="56.0" lengthAdjust="spacingAndGlyphs">bis</tspan>
+  <tspan x="1002.5" y="299.0" font-size="23.0px" textLength="63.0" lengthAdjust="spacingAndGlyphs">zur</tspan>
+  <tspan x="1087.0" y="293.25" font-size="34.5px" textLength="93.5" lengthAdjust="spacingAndGlyphs">ihrer</tspan>
+  <tspan x="1198.0" y="298.5" font-size="44.0px" textLength="224.0" lengthAdjust="spacingAndGlyphs">Ausreifung</tspan>
+  <tspan x="1444.0" y="293.75" font-size="34.5px" textLength="119.5" lengthAdjust="spacingAndGlyphs">haben</tspan>
+  <tspan x="214.0" y="366.5" font-size="34.0px" textLength="242.5" lengthAdjust="spacingAndGlyphs">verheerende</tspan>
+  <tspan x="468.0" y="371.0" font-size="44.0px" textLength="295.0" lengthAdjust="spacingAndGlyphs">Auswirkungen</tspan>
+  <tspan x="776.5" y="366.25" font-size="34.5px" textLength="68.0" lengthAdjust="spacingAndGlyphs">auf</tspan>
+  <tspan x="853.5" y="366.0" font-size="34.0px" textLength="53.5" lengthAdjust="spacingAndGlyphs">ihr</tspan>
+  <tspan x="921.5" y="373.75" font-size="38.5px" textLength="180.5" lengthAdjust="spacingAndGlyphs">gesamtes</tspan>
+  <tspan x="1118.5" y="373.5" font-size="40.0px" textLength="158.5" lengthAdjust="spacingAndGlyphs">späteres</tspan>
+  <tspan x="1292.0" y="366.75" font-size="34.5px" textLength="124.0" lengthAdjust="spacingAndGlyphs">Leben</tspan>
+  <tspan x="1434.0" y="367.25" font-size="33.5px" textLength="6.0" lengthAdjust="spacingAndGlyphs">!</tspan>
+</text>
+<text x="855.0" y="2127.0" xml:space="preserve"> </text>
+<text x="855.0" y="2128.0">
+  <tspan x="855.0" y="2144.75" font-size="33.5px" textLength="71.5" lengthAdjust="spacingAndGlyphs">200</tspan>
+</text>
+</svg>

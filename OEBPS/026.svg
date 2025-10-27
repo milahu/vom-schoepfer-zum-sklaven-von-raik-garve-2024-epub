@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1714 2350"
+ width="1714" height="2350"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1714" height="2350" preserveAspectRatio="none" xlink:href="images/026.avif"/>
+<text x="222.5" y="194.5" xml:space="preserve"> </text>
+<text x="222.5" y="195.5">
+  <tspan x="222.5" y="216.75" font-size="29.5px" textLength="60.0" lengthAdjust="spacingAndGlyphs">ten</tspan>
+  <tspan x="303.0" y="214.25" font-size="35.5px" textLength="155.0" lengthAdjust="spacingAndGlyphs">werden.</tspan>
+  <tspan x="481.5" y="214.75" font-size="33.5px" textLength="138.5" lengthAdjust="spacingAndGlyphs">Unsere</tspan>
+  <tspan x="642.5" y="218.5" font-size="44.0px" textLength="230.0" lengthAdjust="spacingAndGlyphs">Handlungs-</tspan>
+  <tspan x="894.5" y="213.75" font-size="34.5px" textLength="74.0" lengthAdjust="spacingAndGlyphs">und</tspan>
+  <tspan x="989.5" y="217.75" font-size="44.5px" textLength="578.5" lengthAdjust="spacingAndGlyphs">Entscheidungsmöglichkeiten</tspan>
+  <tspan x="224.5" y="287.75" font-size="34.5px" textLength="80.0" lengthAdjust="spacingAndGlyphs">sind</tspan>
+  <tspan x="318.5" y="288.0" font-size="35.0px" textLength="112.0" lengthAdjust="spacingAndGlyphs">damit</tspan>
+  <tspan x="443.0" y="293.75" font-size="22.5px" textLength="74.5" lengthAdjust="spacingAndGlyphs">von</tspan>
+  <tspan x="530.5" y="287.75" font-size="34.5px" textLength="215.5" lengthAdjust="spacingAndGlyphs">vornherein</tspan>
+  <tspan x="759.5" y="292.5" font-size="44.0px" textLength="179.5" lengthAdjust="spacingAndGlyphs">begrenzt.</tspan>
+  <tspan x="224.0" y="434.25" font-size="33.5px" textLength="124.0" lengthAdjust="spacingAndGlyphs">Sebbe</tspan>
+  <tspan x="222.5" y="509.25" font-size="40.5px" textLength="102.5" lengthAdjust="spacingAndGlyphs">Raik,</tspan>
+  <tspan x="344.5" y="506.5" font-size="34.0px" textLength="178.5" lengthAdjust="spacingAndGlyphs">möchtest</tspan>
+  <tspan x="540.5" y="507.0" font-size="33.0px" textLength="60.0" lengthAdjust="spacingAndGlyphs">Du</tspan>
+  <tspan x="616.5" y="512.0" font-size="23.0px" textLength="67.0" lengthAdjust="spacingAndGlyphs">uns</tspan>
+  <tspan x="701.0" y="506.5" font-size="34.0px" textLength="96.5" lengthAdjust="spacingAndGlyphs">noch</tspan>
+  <tspan x="815.0" y="509.75" font-size="40.5px" textLength="186.0" lengthAdjust="spacingAndGlyphs">erläutern,</tspan>
+  <tspan x="1021.0" y="506.5" font-size="34.0px" textLength="67.0" lengthAdjust="spacingAndGlyphs">auf</tspan>
+  <tspan x="1100.0" y="506.5" font-size="34.0px" textLength="139.0" lengthAdjust="spacingAndGlyphs">welche</tspan>
+  <tspan x="1255.0" y="507.0" font-size="33.0px" textLength="66.0" lengthAdjust="spacingAndGlyphs">Art</tspan>
+  <tspan x="1337.0" y="506.25" font-size="33.5px" textLength="66.5" lengthAdjust="spacingAndGlyphs">wir</tspan>
+  <tspan x="1421.0" y="506.5" font-size="34.0px" textLength="53.5" lengthAdjust="spacingAndGlyphs">als</tspan>
+  <tspan x="1492.5" y="507.0" font-size="33.0px" textLength="74.5" lengthAdjust="spacingAndGlyphs">Ge-</tspan>
+  <tspan x="223.5" y="578.75" font-size="34.5px" textLength="185.5" lengthAdjust="spacingAndGlyphs">sellschaft</tspan>
+  <tspan x="422.5" y="589.5" font-size="33.0px" textLength="117.5" lengthAdjust="spacingAndGlyphs">genau</tspan>
+  <tspan x="554.0" y="586.5" font-size="39.0px" textLength="178.0" lengthAdjust="spacingAndGlyphs">gesteuert</tspan>
+  <tspan x="745.5" y="579.25" font-size="34.5px" textLength="146.5" lengthAdjust="spacingAndGlyphs">werden</tspan>
+  <tspan x="905.0" y="579.25" font-size="34.5px" textLength="146.5" lengthAdjust="spacingAndGlyphs">können</tspan>
+  <tspan x="1067.0" y="579.75" font-size="33.5px" textLength="18.0" lengthAdjust="spacingAndGlyphs">?</tspan>
+</text>
+<text x="865.5" y="2122.5" xml:space="preserve"> </text>
+<text x="865.5" y="2123.5">
+  <tspan x="865.5" y="2140.0" font-size="33.0px" textLength="47.0" lengthAdjust="spacingAndGlyphs">26</tspan>
+</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1" viewBox="0 0 1724 2363"
+ width="1724" height="2363"
+ style="margin:auto"
+>
+<style>
+text, tspan { dominant-baseline: mathematical; fill: transparent; }
+svg { background: #e2e2e2; }
+@media (prefers-color-scheme: dark) {
+ svg { background: #1b1b1b; }
+ image { filter: invert(); }
+}
+</style>
+<image x="0" y="0" width="1724" height="2363" preserveAspectRatio="none" xlink:href="images/269.avif"/>
+<text x="178.5" y="798.5" xml:space="preserve"> </text>
+<text x="178.5" y="799.5">
+  <tspan x="178.5" y="860.0" font-size="112.0px" textLength="318.0" lengthAdjust="spacingAndGlyphs">Vom</tspan>
+  <tspan x="550.5" y="874.0" font-size="149.0px" textLength="608.5" lengthAdjust="spacingAndGlyphs">Schöpfer</tspan>
+  <tspan x="1203.5" y="877.0" font-size="78.0px" textLength="290.5" lengthAdjust="spacingAndGlyphs">zum</tspan>
+  <tspan x="571.5" y="1044.75" font-size="116.5px" textLength="540.0" lengthAdjust="spacingAndGlyphs">Sklaven</tspan>
+  <tspan x="212.5" y="1201.0" font-size="71.0px" textLength="162.0" lengthAdjust="spacingAndGlyphs">Der</tspan>
+  <tspan x="402.0" y="1199.25" font-size="74.5px" textLength="496.0" lengthAdjust="spacingAndGlyphs">unsichtbare</tspan>
+  <tspan x="929.0" y="1209.5" font-size="95.0px" textLength="244.0" lengthAdjust="spacingAndGlyphs">Krieg</tspan>
+  <tspan x="1205.0" y="1221.25" font-size="71.5px" textLength="255.0" lengthAdjust="spacingAndGlyphs">gegen</tspan>
+  <tspan x="508.0" y="1318.25" font-size="74.5px" textLength="125.5" lengthAdjust="spacingAndGlyphs">die</tspan>
+  <tspan x="664.5" y="1317.75" font-size="74.5px" textLength="504.0" lengthAdjust="spacingAndGlyphs">Menschheit</tspan>
+  <tspan x="440.5" y="1545.0" font-size="65.0px" textLength="312.0" lengthAdjust="spacingAndGlyphs">Gespräche</tspan>
+  <tspan x="775.0" y="1538.0" font-size="51.0px" textLength="98.0" lengthAdjust="spacingAndGlyphs">mit</tspan>
+  <tspan x="893.5" y="1537.75" font-size="51.5px" textLength="140.5" lengthAdjust="spacingAndGlyphs">Raik</tspan>
+  <tspan x="1056.0" y="1538.5" font-size="50.0px" textLength="178.0" lengthAdjust="spacingAndGlyphs">Garve</tspan>
+</text>
+</svg>
